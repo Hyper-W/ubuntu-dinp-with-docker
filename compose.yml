@@ -1,0 +1,9 @@
+services:
+  dinp:
+    build:
+      context: .
+    container_name: dinp
+    image: ghcr.io/hyper-w/dinp:ubuntu-docker
+    privileged: true
+    cgroup: host
+    tty: true
